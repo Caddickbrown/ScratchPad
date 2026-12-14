@@ -1,10 +1,9 @@
 name: Linux
 
 on:
+  # Only a tagged release or a manual run, never every push or PR (Dan, 14 Dec).
   push:
     tags: ['v*']
-  pull_request:
-    paths: ["linux/**", "core/**", "shared/**", ".github/workflows/linux.yml"]
   workflow_dispatch:
 
 concurrency:
